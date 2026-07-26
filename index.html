@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Zoë | PUfHie Sharpening Block</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+  :root{
+    --primary:#008260;
+    --primary-dark:#00543f;
+    --primary-tint:#E6F3EF;
+    --secondary:#EF810A;
+    --secondary-tint:#FDECD9;
+    --neutral:#E2E2E2;
+    --page-bg:#FAFAF9;
+    --card-bg:#FFFFFF;
+    --ink:#1C1E1D;
+    --ink-soft:#5B615E;
+    --border:#E7E5E2;
+    --font-display:'Barlow Condensed',sans-serif;
+    --font-body:'Figtree',sans-serif;
+    --font-mono:'DM Mono',monospace;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  body{
+    margin:0;
+    background:var(--page-bg);
+    font-family:var(--font-body);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:100px;
+  }
+  .hero{
+    background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);
+    color:#fff;
+    padding:40px 24px 32px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:'';
+    position:absolute;
+    right:-60px; top:-60px;
+    width:220px; height:220px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.06);
+  }
+  .hero-logo{
+    position:absolute;
+    top:20px;
+    right:20px;
+    width:130px;
+    height:auto;
+    z-index:2;
+  }
+  .hero-eyebrow{
+    font-family:var(--font-mono);
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    opacity:0.85;
+    margin:0 0 8px;
+  }
+  .hero h1{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:44px;
+    line-height:0.95;
+    margin:0 0 6px;
+    letter-spacing:-0.5px;
+  }
+  .hero p.sub{
+    font-family:var(--font-body);
+    font-size:15px;
+    opacity:0.92;
+    margin:0;
+    max-width:520px;
+  }
+  .hero-meta{
+    display:flex;
+    gap:18px;
+    margin-top:18px;
+    flex-wrap:wrap;
+  }
+  .hero-meta-item{
+    font-family:var(--font-mono);
+    font-size:12px;
+    background:rgba(255,255,255,0.14);
+    padding:6px 12px;
+    border-radius:100px;
+  }
+  nav.tabs{
+    display:flex;
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:var(--card-bg);
+    border-bottom:1px solid var(--border);
+    overflow-x:auto;
+  }
+  nav.tabs button{
+    flex:1;
+    min-width:110px;
+    background:none;
+    border:none;
+    padding:16px 8px;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:0.5px;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    cursor:pointer;
+    border-bottom:3px solid transparent;
+  }
+  nav.tabs button.active{
+    color:var(--primary);
+    border-bottom-color:var(--primary);
+  }
+  main{max-width:720px;margin:0 auto;padding:20px 16px 40px;}
+  .panel{display:none;}
+  .panel.active{display:block;}
+
+  /* Overview */
+  .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px;}
+  .stat-card{
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:16px;
+  }
+  .stat-card .num{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:30px;
+    color:var(--primary);
+    line-height:1;
+  }
+  .stat-card .label{
+    font-family:var(--font-mono);
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+    color:var(--ink-soft);
+    margin-top:6px;
+  }
+  .info-box{
+    background:var(--primary-tint);
+    border-radius:14px;
+    padding:18px 20px;
+    margin-bottom:16px;
+  }
+  .info-box h3{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:20px;
+    margin:0 0 8px;
+    color:var(--primary-dark);
+  }
+  .info-box p{margin:0 0 8px;font-size:14px;line-height:1.55;color:var(--ink);}
+  .info-box p:last-child{margin-bottom:0;}
+  .info-box ul{margin:8px 0 0;padding-left:18px;}
+  .info-box li{font-size:14px;line-height:1.6;margin-bottom:4px;}
+  .coach-note{
+    border-left:3px solid var(--secondary);
+    background:var(--secondary-tint);
+    padding:12px 16px;
+    border-radius:0 10px 10px 0;
+    font-style:italic;
+    font-size:13.5px;
+    line-height:1.55;
+    margin:10px 0 14px;
+    color:#5C3A0F;
+  }
+  h2.section-title{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:24px;
+    margin:28px 0 12px;
+    color:var(--ink);
+  }
+  h2.section-title:first-child{margin-top:0;}
+
+  /* Weekly schedule */
+  .week-block{margin-bottom:14px;}
+  .week-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:10px;
+    padding-bottom:8px;
+    border-bottom:2px solid var(--ink);
+    cursor:pointer;
+    -webkit-user-select:none;
+    user-select:none;
+  }
+  .week-header .wh-left{display:flex;flex-direction:column;}
+  .week-header h2{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:26px;
+    margin:0;
+  }
+  .week-header .week-dates{
+    font-family:var(--font-mono);
+    font-size:12px;
+    color:var(--ink-soft);
+  }
+  .week-expand-btn{
+    width:34px;height:34px;
+    border-radius:50%;
+    border:1.5px solid var(--border);
+    background:var(--page-bg);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--font-body);
+    font-size:18px;
+    color:var(--ink-soft);
+    flex-shrink:0;
+    pointer-events:none;
+  }
+  .week-body{display:none;}
+  .week-body.open{display:block;}
+  .week-tag{
+    display:inline-block;
+    font-family:var(--font-mono);
+    font-size:10px;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+    background:var(--neutral);
+    padding:3px 9px;
+    border-radius:100px;
+    margin-bottom:6px;
+    color:var(--ink-soft);
+  }
+  .day-card{
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-left:5px solid var(--neutral);
+    border-radius:12px;
+    margin-bottom:10px;
+    overflow:hidden;
+  }
+  .day-card.type-run{border-left-color:var(--primary);}
+  .day-card.type-long{border-left-color:var(--secondary);}
+  .day-card.type-rest{border-left-color:var(--neutral);}
+  .day-card.type-strength{border-left-color:#7CC4AE;}
+  .day-card.type-race{border-left-color:#C0392B;}
+
+  .day-card-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 16px;
+    cursor:pointer;
+    -webkit-user-select:none;
+    user-select:none;
+  }
+  .day-card-head .dh-left{display:flex;flex-direction:column;gap:2px;}
+  .day-card-head .day-name{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:18px;
+  }
+  .day-card-head .day-sub{
+    font-family:var(--font-mono);
+    font-size:11px;
+    color:var(--ink-soft);
+    text-transform:uppercase;
+  }
+  .expand-btn{
+    width:30px;height:30px;
+    border-radius:50%;
+    border:1.5px solid var(--border);
+    background:var(--page-bg);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--font-body);
+    font-size:16px;
+    color:var(--ink-soft);
+    flex-shrink:0;
+    pointer-events:none;
+  }
+  .day-card-body{
+    display:none;
+    padding:0 16px 16px;
+  }
+  .day-card-body.open{display:block;}
+  .session-cols{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:10px;
+    margin-top:8px;
+  }
+  .session-col{
+    background:var(--page-bg);
+    border-radius:10px;
+    padding:10px 12px;
+  }
+  .session-col .col-label{
+    font-family:var(--font-mono);
+    font-size:10px;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+    color:var(--primary);
+    margin-bottom:4px;
+    font-weight:500;
+  }
+  .session-col p{margin:0;font-size:13.5px;line-height:1.5;}
+  .rpe-tag{
+    display:inline-block;
+    font-family:var(--font-mono);
+    font-size:11px;
+    background:var(--ink);
+    color:#fff;
+    padding:2px 8px;
+    border-radius:100px;
+    margin-left:6px;
+  }
+
+  /* Strength */
+  .ex-desc{
+    display:block;
+    font-family:var(--font-body);
+    font-weight:400;
+    font-size:12px;
+    line-height:1.45;
+    color:var(--ink-soft);
+    margin-top:3px;
+  }
+  .ex-table-wrap{
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-radius:14px;
+    overflow:hidden;
+    margin-bottom:18px;
+  }
+  .ex-table-title{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:19px;
+    padding:14px 16px 8px;
+    color:var(--primary-dark);
+  }
+  table.ex-table{width:100%;border-collapse:collapse;}
+  table.ex-table th{
+    font-family:var(--font-mono);
+    font-size:10px;
+    text-transform:uppercase;
+    letter-spacing:0.4px;
+    text-align:left;
+    color:var(--ink-soft);
+    padding:8px 12px;
+    border-bottom:1px solid var(--border);
+  }
+  table.ex-table td{
+    padding:10px 12px;
+    font-size:13px;
+    line-height:1.45;
+    border-bottom:1px solid var(--border);
+    vertical-align:top;
+  }
+  table.ex-table tr:last-child td{border-bottom:none;}
+  table.ex-table td.ex-name{font-weight:600;}
+  table.ex-table td.ex-sets{font-family:var(--font-mono);font-size:12px;white-space:nowrap;}
+
+  /* Pace guide */
+  .rpe-scale{display:flex;flex-direction:column;gap:8px;margin-bottom:20px;}
+  .rpe-row{
+    display:grid;
+    grid-template-columns:44px 1fr;
+    gap:12px;
+    align-items:center;
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:10px 14px;
+  }
+  .rpe-num{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:22px;
+    color:var(--primary);
+    text-align:center;
+  }
+  .rpe-row .rpe-txt strong{display:block;font-size:13.5px;}
+  .rpe-row .rpe-txt span{font-size:12px;color:var(--ink-soft);}
+
+  /* Floating buttons */
+  .fab{
+    position:fixed;
+    bottom:20px;
+    z-index:60;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:12px 18px;
+    border-radius:100px;
+    border:none;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:14px;
+    letter-spacing:0.3px;
+    text-transform:uppercase;
+    cursor:pointer;
+    box-shadow:0 6px 18px rgba(0,0,0,0.18);
+    color:#fff;
+  }
+  .fab-home{right:16px;background:var(--primary);}
+  .fab-cal{left:16px;background:var(--secondary);}
+
+  .modal-overlay{
+    display:none;
+    position:fixed;inset:0;
+    background:rgba(0,0,0,0.45);
+    z-index:100;
+    align-items:flex-end;
+  }
+  .modal-overlay.open{display:flex;}
+  .modal-sheet{
+    background:var(--card-bg);
+    width:100%;
+    border-radius:20px 20px 0 0;
+    padding:22px 20px 28px;
+    max-height:80vh;
+    overflow-y:auto;
+  }
+  .modal-sheet h3{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:22px;
+    margin:0 0 14px;
+  }
+  .device-toggle{display:flex;gap:8px;margin-bottom:16px;}
+  .device-toggle button{
+    flex:1;padding:9px;border-radius:100px;
+    border:1.5px solid var(--border);
+    background:var(--page-bg);
+    font-family:var(--font-body);font-weight:600;font-size:13px;
+    color:var(--ink-soft);cursor:pointer;
+  }
+  .device-toggle button.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .modal-steps{display:none;}
+  .modal-steps.active{display:block;}
+  .modal-steps ol{margin:0;padding-left:20px;}
+  .modal-steps li{font-size:13.5px;line-height:1.6;margin-bottom:8px;}
+  .modal-close{
+    display:block;
+    width:100%;
+    margin-top:16px;
+    padding:12px;
+    border-radius:100px;
+    border:1.5px solid var(--border);
+    background:none;
+    font-family:var(--font-body);
+    font-weight:600;
+    font-size:14px;
+    color:var(--ink-soft);
+    cursor:pointer;
+  }
+  .sign-off{
+    text-align:center;
+    font-family:var(--font-display);
+    font-size:15px;
+    color:var(--ink-soft);
+    padding:30px 20px 10px;
+  }
+  .sign-off strong{color:var(--primary-dark);}
+  .footer-logo{
+    display:block;
+    width:104px;
+    height:auto;
+    margin:16px auto 4px;
+    opacity:0.92;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <img class="hero-logo" src="data:image/png;base64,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" alt="findYOURgroove">
+  <p class="hero-eyebrow">findYOURgroove &middot; sharpening block</p>
+  <h1>Zoë&nbsp;/ PUfHie</h1>
+  <p class="sub">Sharpen, test, execute. First stop on the road to UTCT UT100.</p>
+  <div class="hero-meta">
+    <span class="hero-meta-item">22 Aug 2026</span>
+    <span class="hero-meta-item">25km &middot; Beau Constantia&nbsp;&rarr;&nbsp;Green Point</span>
+    <span class="hero-meta-item">4 week block</span>
+  </div>
+</div>
+
+<nav class="tabs">
+  <button class="tab-btn active" data-tab="schedule">Weekly Schedule</button>
+  <button class="tab-btn" data-tab="overview">Overview</button>
+  <button class="tab-btn" data-tab="strength">Strength</button>
+  <button class="tab-btn" data-tab="pace">Pace Guide</button>
+</nav>
+
+<main>
+
+  <!-- ===== OVERVIEW ===== -->
+  <section class="panel" id="panel-overview">
+    <div class="stat-grid">
+      <div class="stat-card"><div class="num">4</div><div class="label">Weeks to race</div></div>
+      <div class="stat-card"><div class="num">25km</div><div class="label">Race distance</div></div>
+      <div class="stat-card"><div class="num">22 Aug</div><div class="label">Race day</div></div>
+      <div class="stat-card"><div class="num">RPE 3&ndash;9</div><div class="label">Intensity range</div></div>
+    </div>
+
+    <div class="info-box">
+      <h3>What this block is</h3>
+      <p>This isn't a base-building block. You've already got the engine (45+km weeks, marathon-comfortable, Two Oceans 56km in the bag). This block is about sharpening what's already there and testing your fuelling strategy properly before we load anything harder.</p>
+      <p>PUfHie is stop one of four races between now and UTCT EX23 in November. We're building and handing over this block on its own. How you feel and perform here shapes what the Gun Run block looks like, not the other way around. Every one of these is a working session for the bigger goal: UT100 in November 2027.</p>
+    </div>
+
+    <div class="info-box">
+      <h3>How we're training</h3>
+      <p>Everything is prescribed by feel (RPE, CR-10 scale) and time on feet, not pace. Vertical gain builds gradually week to week to match PUfHie's Platteklip climb.</p>
+      <p style="margin-bottom:0;">Wednesdays are your community session this block, a mix of whatever the group's doing. No structure from me there, just go have fun.</p>
+    </div>
+
+    <div class="coach-note">Heads up: your community group has a 10km time trial on 29 August, the week right after this block ends. It's not built into this plan since it falls outside the PUfHie window, but keep it in mind for how you recover race week.</div>
+
+    <div class="coach-note">Who am I on the other side of this hard goal? Hold onto that. It's already carried you through a marathon and an ultra, it'll carry you through this too.</div>
+  </section>
+
+  <!-- ===== SCHEDULE ===== -->
+  <section class="panel active" id="panel-schedule">
+    <div id="weeks-container"></div>
+  </section>
+
+  <!-- ===== STRENGTH ===== -->
+  <section class="panel" id="panel-strength">
+    <p style="font-size:13.5px;color:var(--ink-soft);margin-top:0;">Full descriptions are included under each exercise, in case anything's unfamiliar. Move through these with control, none of this should be rushed.</p>
+
+    <div class="ex-table-wrap">
+      <div class="ex-table-title">Mobility</div>
+      <table class="ex-table">
+        <thead><tr><th>Exercise</th><th>Sets&nbsp;x&nbsp;Reps</th><th>Coaching Cue</th><th>Why It Matters</th></tr></thead>
+        <tbody>
+          <tr><td class="ex-name">Deep Hip Flexor Lunge<span class="ex-desc">Kneel in a half-lunge with your back knee on the ground, then gently push your hips forward to feel a stretch down the front of your back leg's hip.</span></td><td class="ex-sets">2 x 6/side</td><td>Tuck the pelvis under, sink deeper each rep</td><td>Frees up hip extension for climbing</td></tr>
+          <tr><td class="ex-name">Pigeon Pose<span class="ex-desc">Sit with one leg bent in front of you and the other stretched out straight behind you, then fold your chest forward over the front leg.</span></td><td class="ex-sets">2 x 45s/side</td><td>Square the hips, breathe into it</td><td>Releases glute and hip tightness from volume</td></tr>
+          <tr><td class="ex-name">Thoracic Rotation<span class="ex-desc">On hands and knees, slide one arm underneath your body and thread it through, then rotate it back up toward the ceiling, twisting through your upper back.</span></td><td class="ex-sets">2 x 8/side</td><td>Rotate from the ribs, not the hips</td><td>Arm drive efficiency on climbs</td></tr>
+          <tr><td class="ex-name">Ankle CARs<span class="ex-desc">Lift one foot off the ground and slowly trace the biggest circle you can with your toes, moving the ankle through its full range.</span></td><td class="ex-sets">2 x 6/side</td><td>Slow controlled circles, full range</td><td>Protects ankles on technical descents</td></tr>
+          <tr><td class="ex-name">Walking Lunge + Overhead Reach<span class="ex-desc">Step forward into a lunge, and as you sink down, reach both arms straight up overhead.</span></td><td class="ex-sets">2 x 8/side</td><td>Reach tall on every step</td><td>Combines hip mobility with trunk extension</td></tr>
+          <tr><td class="ex-name">Hip 90-90 Active Rotation<span class="ex-desc">Sit on the floor with both knees bent at 90 degrees, one leg in front of you and one out to the side, then rotate both knees over to the opposite side without using your hands for help.</span></td><td class="ex-sets">2 x 6/side</td><td>Chest stays upright through the switch</td><td>Rotational hip control for uneven trail</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="ex-table-wrap">
+      <div class="ex-table-title">Stability</div>
+      <table class="ex-table">
+        <thead><tr><th>Exercise</th><th>Sets&nbsp;x&nbsp;Reps</th><th>Coaching Cue</th><th>Why It Matters</th></tr></thead>
+        <tbody>
+          <tr><td class="ex-name">Single-Leg Glute Bridge<span class="ex-desc">Lying on your back with one foot flat on the floor and the other leg lifted straight up, push your hips up toward the ceiling using only the planted leg.</span></td><td class="ex-sets">3 x 10/side</td><td>Hips level throughout, no rotation</td><td>Direct glute med work, your knee insurance</td></tr>
+          <tr><td class="ex-name">Bulgarian Split Squat<span class="ex-desc">With your rear foot resting on a bench or step behind you, lower straight down on the front leg until your back knee nearly taps the floor.</span></td><td class="ex-sets">3 x 8/side</td><td>Front knee tracks over the laces</td><td>Single-leg strength for climbs</td></tr>
+          <tr><td class="ex-name">Copenhagen Adduction<span class="ex-desc">Lying on your side with your top foot resting on a bench, lift your bottom leg and hips off the ground using your inner thigh. Start with the top leg bent for an easier version.</span></td><td class="ex-sets">3 x 6-8/side</td><td>Start with the regressed version, top leg bent</td><td>Adductor strength, protects against knee valgus</td></tr>
+          <tr><td class="ex-name">Heavy Lateral Band Walk<span class="ex-desc">With a resistance band looped around your legs just above the knees, sit into a mini-squat and step sideways, keeping tension on the band the whole time.</span></td><td class="ex-sets">3 x 10 steps/side</td><td>Band low, stay in a mini-squat</td><td>Glute med under real load</td></tr>
+          <tr><td class="ex-name">Single-Leg RDL<span class="ex-desc">Standing on one leg, hinge forward at the hip while your other leg extends straight out behind you, keeping your back flat, like a kickstand tipping forward.</span></td><td class="ex-sets">3 x 8/side</td><td>Hinge from the hip, back flat</td><td>Posterior chain strength and balance combined</td></tr>
+          <tr><td class="ex-name">Bosu Balance Squat<span class="ex-desc">Standing on top of a Bosu ball (dome side up), perform a slow, controlled squat while keeping your balance on the unstable surface.</span></td><td class="ex-sets">3 x 10</td><td>Slow and controlled, don't rush the wobble</td><td>Builds proprioception for technical terrain</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="ex-table-wrap">
+      <div class="ex-table-title">Core</div>
+      <table class="ex-table">
+        <thead><tr><th>Exercise</th><th>Sets&nbsp;x&nbsp;Reps</th><th>Coaching Cue</th><th>Why It Matters</th></tr></thead>
+        <tbody>
+          <tr><td class="ex-name">Long Plank<span class="ex-desc">Forearms and toes on the ground, body in one straight line from head to heels, hold the position.</span></td><td class="ex-sets">3 x 45-60s</td><td>Ribs stacked over hips</td><td>Core endurance for time on feet</td></tr>
+          <tr><td class="ex-name">Pallof Press<span class="ex-desc">Holding a resistance band or cable anchored to your side at chest height, press it straight out in front of you and resist it pulling your torso to rotate.</span></td><td class="ex-sets">3 x 10/side</td><td>Resist the pull, don't let the torso rotate</td><td>Anti-rotation strength for descents</td></tr>
+          <tr><td class="ex-name">Suitcase Carry<span class="ex-desc">Hold a weight in one hand down by your side, like a suitcase, and walk normally, resisting the urge to lean away from it.</span></td><td class="ex-sets">3 x 30m/side</td><td>Stay tall, resist leaning</td><td>Trains the core the way trail actually loads it</td></tr>
+          <tr><td class="ex-name">Hanging Knee Raise<span class="ex-desc">Hang from a bar with straight arms and lift your knees up toward your chest with control, then lower them back down slowly.</span></td><td class="ex-sets">3 x 10</td><td>No swinging, control the descent</td><td>Lower ab and hip flexor strength</td></tr>
+          <tr><td class="ex-name">Glute Bridge March<span class="ex-desc">Hold a glute bridge position with hips lifted, then lift one foot off the floor and place it back down, alternating sides without letting your hips drop.</span></td><td class="ex-sets">3 x 10/side</td><td>Hips stay level as the leg lifts</td><td>Core-glute integration under fatigue</td></tr>
+          <tr><td class="ex-name">Weighted Dead Bug<span class="ex-desc">Lying on your back holding a light weight in both hands above your chest, slowly extend one arm overhead and the opposite leg straight out, keeping your lower back pressed flat to the floor.</span></td><td class="ex-sets">3 x 8/side</td><td>Lower back pinned to the floor throughout</td><td>Loaded anti-extension core control</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="coach-note">Min. 2x/week. Slot one session in after your long run when your legs are already fatigued, that's when this work matters most. Strength stays 48-72hrs clear of your hardest session of the week.</div>
+  </section>
+
+  <!-- ===== PACE GUIDE ===== -->
+  <section class="panel" id="panel-pace">
+    <h2 class="section-title" style="margin-top:0;">RPE Guide (CR-10)</h2>
+    <p style="font-size:13.5px;color:var(--ink-soft);margin-top:-6px;">No pace targets in this block. Heart rate isn't reliable for you right now either, given the iron situation. Effort, feel, and the talk test are your instruments.</p>
+    <div class="rpe-scale">
+      <div class="rpe-row"><div class="rpe-num">1-2</div><div class="rpe-txt"><strong>Recovery</strong><span>Barely feels like effort, full conversation with ease</span></div></div>
+      <div class="rpe-row"><div class="rpe-num">3-4</div><div class="rpe-txt"><strong>Easy</strong><span>Comfortable, could hold this for hours, full sentences</span></div></div>
+      <div class="rpe-row"><div class="rpe-num">5-6</div><div class="rpe-txt"><strong>Steady / long run</strong><span>Working, but sustainable, talking gets a little harder</span></div></div>
+      <div class="rpe-row"><div class="rpe-num">6-7</div><div class="rpe-txt"><strong>Quality / hills</strong><span>Comfortably hard, short phrases only</span></div></div>
+      <div class="rpe-row"><div class="rpe-num">8-9</div><div class="rpe-txt"><strong>Hard</strong><span>Talking is difficult, this is race-effort territory</span></div></div>
+      <div class="rpe-row"><div class="rpe-num">10</div><div class="rpe-txt"><strong>Max</strong><span>Not used in this block</span></div></div>
+    </div>
+
+    <h2 class="section-title">The Talk Test</h2>
+    <div class="info-box">
+      <p><strong>Comfortable:</strong> can speak without difficulty. This is your easy and recovery running.</p>
+      <p><strong>Labored:</strong> can speak, but only a sentence at a time before you're out of breath. This is steady and long run territory.</p>
+      <p><strong>Uncomfortable:</strong> can barely speak at all. This is quality session and race effort only, used sparingly this block.</p>
+    </div>
+
+    <h2 class="section-title">Vertical Gain Progression</h2>
+    <div class="info-box">
+      <p>Time-based volume, not distance, and vertical gain tracked weekly alongside it. PUfHie's Platteklip Gorge climb is the target profile we're building toward. Vert builds gradually from Week 2, peaks in Week 3, and comes down through the taper.</p>
+    </div>
+  </section>
+
+</main>
+
+<div class="sign-off">The goal isn't easy. The goal is better.</div>
+<img class="footer-logo" src="data:image/png;base64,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" alt="findYOURgroove">
+
+<!-- FLOATING BUTTONS -->
+<button class="fab fab-home" id="btn-home">+ Home Screen</button>
+<button class="fab fab-cal" id="btn-cal">+ Add to Calendar</button>
+
+<!-- HOME SCREEN MODAL -->
+<div class="modal-overlay" id="modal-home">
+  <div class="modal-sheet">
+    <h3>Add to Home Screen</h3>
+    <div class="device-toggle">
+      <button class="dt-btn active" data-target="home-iphone">iPhone</button>
+      <button class="dt-btn" data-target="home-samsung">Samsung</button>
+    </div>
+    <div class="modal-steps active" id="home-iphone">
+      <ol>
+        <li>Tap the <strong>Share</strong> icon at the bottom of Safari.</li>
+        <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
+        <li>Tap <strong>Add</strong> in the top right corner.</li>
+        <li>Your program is now one tap away, right on your home screen.</li>
+      </ol>
+    </div>
+    <div class="modal-steps" id="home-samsung">
+      <ol>
+        <li>Tap the <strong>three-dot menu</strong> in your browser.</li>
+        <li>Tap <strong>Add page to</strong>, then <strong>Home screen</strong>.</li>
+        <li>Confirm by tapping <strong>Add</strong>.</li>
+        <li>Alternatively, open <strong>My Files</strong> and save this page as a shortcut.</li>
+      </ol>
+    </div>
+    <button class="modal-close" data-close="modal-home">Got it</button>
+  </div>
+</div>
+
+<!-- CALENDAR MODAL -->
+<div class="modal-overlay" id="modal-cal">
+  <div class="modal-sheet">
+    <h3>Add to Calendar</h3>
+    <p style="font-size:13.5px;color:var(--ink-soft);margin-top:-6px;">This downloads every session in this block to your calendar, on the correct dates.</p>
+    <div class="device-toggle">
+      <button class="dt-btn active" data-target="cal-iphone">iPhone</button>
+      <button class="dt-btn" data-target="cal-samsung">Samsung</button>
+    </div>
+    <div class="modal-steps active" id="cal-iphone">
+      <ol>
+        <li>Tap <strong>Download Calendar File</strong> below.</li>
+        <li>Tap the downloaded file in your Files app or download banner.</li>
+        <li>Tap <strong>Add All</strong> when prompted by Calendar.</li>
+        <li>Every session in this block is now in your calendar.</li>
+      </ol>
+    </div>
+    <div class="modal-steps" id="cal-samsung">
+      <ol>
+        <li>Tap <strong>Download Calendar File</strong> below.</li>
+        <li>Open the file from your notifications or Downloads folder.</li>
+        <li>Choose <strong>Samsung Calendar</strong> or <strong>Google Calendar</strong> to import.</li>
+        <li>Confirm the import when prompted.</li>
+      </ol>
+    </div>
+    <button class="modal-close" id="btn-download-ics" style="background:var(--secondary);border-color:var(--secondary);color:#fff;">Download Calendar File</button>
+    <button class="modal-close" data-close="modal-cal">Close</button>
+  </div>
+</div>
+
+<script>
+// ---------- DATA ----------
+var WEEKS = [
+  {
+    label:"Week 1", tag:"Reassess & Reintroduce", dates:"Mon 27 Jul &ndash; Sun 2 Aug",
+    days:[
+      {date:"Mon 27 Jul", name:"Easy Run", type:"run", sub:"45-60min, RPE 3-4",
+        note:"First day of the block. Easy start, this week is about gathering information, not chasing fitness. How does the body feel coming back into structured running?",
+        warmup:"5min brisk walk, ankle circles, leg swings x10/side",
+        main:"45-60min easy running, flat terrain, RPE 3-4 throughout",
+        cooldown:"5min walk, calf and hip flexor stretch"},
+      {date:"Tue 28 Jul", name:"Strength", type:"strength", sub:"Single-leg + Core",
+        note:"First strength session of the block. Keep loads light, we're checking the knee handles single-leg work cleanly before building.",
+        warmup:"Full mobility flow (see Strength tab)",
+        main:"Stability + Core blocks, Longer Distance table, light load",
+        cooldown:"Pigeon pose 45s/side, deep breathing"},
+      {date:"Wed 29 Jul", name:"Community Run", type:"run", sub:"Just Enjoy It",
+        note:"Your Wednesday session with the community group. It's a mix of whatever the group's doing, no prescription from me here, just go have fun and enjoy the people around you.",
+        warmup:"Whatever the group does",
+        main:"Community session, no structure attached, just enjoy it",
+        cooldown:"Whatever the group does"},
+      {date:"Thu 30 Jul", name:"Rest", type:"rest", sub:"No Quality Yet",
+        note:"No intensity this week, we're still in the reassess window. Full rest or a very easy walk if you're restless.",
+        warmup:"—",
+        main:"Full rest, or 15-20min easy walk",
+        cooldown:"—"},
+      {date:"Fri 31 Jul", name:"Stability & Mobility", type:"strength", sub:"Focus Session",
+        note:"Dedicated mobility and stability day, no running today. This is where the knee and glute med work gets real attention, not squeezed in around a run.",
+        warmup:"Full mobility flow",
+        main:"Mobility table in full, then Stability table, Longer Distance, controlled tempo throughout",
+        cooldown:"Pigeon pose 45s/side, foam roll quads and calves"},
+      {date:"Sat 1 Aug", name:"Long Run", type:"long", sub:"75-90min, RPE 4-5",
+        note:"This is a data-gathering long run, not a vert-building one. Flat to rolling terrain. I want to see how you're recovering and how the legs feel under time on feet before we add climbing.",
+        warmup:"10min easy jog, dynamic mobility",
+        main:"75-90min flat to rolling terrain, RPE 4-5",
+        cooldown:"10min walk, full stretch routine"},
+      {date:"Sun 2 Aug", name:"Easy Run or Rest", type:"rest", sub:"Flex Day",
+        note:"Read Saturday's recovery. If legs feel heavy or the knee is niggling, take the full rest. If you're bouncing, a short easy jog is fine.",
+        warmup:"If running: 5min walk",
+        main:"Optional 20-30min very easy, RPE 2-3, or full rest",
+        cooldown:"Stretch and foam roll regardless"}
+    ]
+  },
+  {
+    label:"Week 2", tag:"Build", dates:"Mon 3 &ndash; Sun 9 Aug",
+    days:[
+      {date:"Mon 3 Aug", name:"Easy Run", type:"run", sub:"45-60min, RPE 3-4",
+        note:"Steady easy running to open the week, good for the knee, keep the effort honestly easy.",
+        warmup:"5min brisk walk, ankle circles, leg swings x10/side",
+        main:"45-60min easy running, flat to rolling terrain, RPE 3-4",
+        cooldown:"5min walk, calf and hip flexor stretch"},
+      {date:"Tue 4 Aug", name:"Strength", type:"strength", sub:"Single-leg + Core",
+        note:"Loads can step up slightly from last week if everything felt clean.",
+        warmup:"Full mobility flow",
+        main:"Stability + Core, Longer Distance table",
+        cooldown:"Hip flexor and glute stretch"},
+      {date:"Wed 5 Aug", name:"Community Run", type:"run", sub:"Just Enjoy It",
+        note:"Community session day, mix of whatever the group's doing. No prescription here, just have fun.",
+        warmup:"Whatever the group does",
+        main:"Community session, no structure attached, just enjoy it",
+        cooldown:"Whatever the group does"},
+      {date:"Thu 6 Aug", name:"Quality: Short Hills", type:"run", sub:"RPE 6-7",
+        note:"First intensity of the block, only if the knee has been clean through Week 1. Short and controlled, this is sharpening, not a fitness test.",
+        warmup:"10min easy jog, 4 x 20s strides",
+        main:"6-8 x 60-90sec hill efforts, RPE 6-7, full recovery jog back down between reps",
+        cooldown:"10min easy jog, full stretch"},
+      {date:"Fri 7 Aug", name:"Stability & Mobility", type:"strength", sub:"Focus Session",
+        note:"Dedicated mobility and stability day ahead of tomorrow's long run. Keep everything controlled, this sets the legs up rather than fatiguing them.",
+        warmup:"Full mobility flow",
+        main:"Mobility table in full, then Stability table, Longer Distance, controlled tempo throughout",
+        cooldown:"Hip flexor and glute stretch, foam roll"},
+      {date:"Sat 8 Aug", name:"Long Run", type:"long", sub:"90-100min",
+        note:"First vert-specific long run of the block. Rolling to hilly terrain, this is where we start layering climbing into the volume.",
+        warmup:"10min easy jog",
+        main:"90-100min, rolling to hilly terrain, RPE 4-6",
+        cooldown:"10min walk, full stretch routine"},
+      {date:"Sun 9 Aug", name:"Easy Run or Rest", type:"rest", sub:"Flex Day",
+        note:"Read yesterday's recovery before deciding.",
+        warmup:"If running: 5min walk",
+        main:"Optional 20-30min very easy, RPE 2-3, or full rest",
+        cooldown:"Stretch and foam roll"}
+    ]
+  },
+  {
+    label:"Week 3", tag:"Peak Week", dates:"Mon 10 &ndash; Sun 16 Aug",
+    days:[
+      {date:"Mon 10 Aug", name:"Easy Run", type:"run", sub:"45-60min, RPE 3-4",
+        note:"Recovery from last week's long run and quality session, keep this honestly easy.",
+        warmup:"5min brisk walk, ankle circles, leg swings x10/side",
+        main:"45-60min easy running, flat to rolling terrain, RPE 3-4",
+        cooldown:"5min walk, calf and hip flexor stretch"},
+      {date:"Tue 11 Aug", name:"Strength", type:"strength", sub:"Single-leg + Core",
+        note:"Biggest week of the block, keep this session sharp but not exhausting.",
+        warmup:"Full mobility flow",
+        main:"Stability + Core, Longer Distance table",
+        cooldown:"Hip flexor and glute stretch"},
+      {date:"Wed 12 Aug", name:"Community Run", type:"run", sub:"Just Enjoy It",
+        note:"Community session day, mix of whatever the group's doing. No prescription here, just have fun.",
+        warmup:"Whatever the group does",
+        main:"Community session, no structure attached, just enjoy it",
+        cooldown:"Whatever the group does"},
+      {date:"Thu 13 Aug", name:"Quality: Hill-Specific", type:"run", sub:"RPE 6-7",
+        note:"This session should mirror Platteklip's climb profile as closely as your local terrain allows. Sustained, not maximal.",
+        warmup:"10min easy jog, 4 x 20s strides",
+        main:"20-25min total time climbing at RPE 6-7, broken into 2-3 sustained efforts with easy jog recovery between",
+        cooldown:"10min easy jog, full stretch"},
+      {date:"Fri 14 Aug", name:"Stability & Mobility", type:"strength", sub:"Focus Session, light",
+        note:"Big long run tomorrow, so keep this one light and controlled. Mobility-led, stability work kept low volume so the legs stay fresh.",
+        warmup:"Full mobility flow",
+        main:"Mobility table in full, then a light pass through Stability, reduced sets",
+        cooldown:"Hip flexor and glute stretch, foam roll"},
+      {date:"Sat 15 Aug", name:"Long Run", type:"long", sub:"110-130min",
+        note:"The biggest run of the block, closest simulation of PUfHie's vert and technical descent. This is the week to be honest with yourself about how you're feeling, not push through something that doesn't feel right.",
+        warmup:"10min easy jog",
+        main:"110-130min, hilly and technical terrain with sustained climbing and descending, RPE 4-6",
+        cooldown:"10-15min walk, full stretch routine, prioritise recovery today and tomorrow"},
+      {date:"Sun 16 Aug", name:"Easy Run or Rest", type:"rest", sub:"Flex Day",
+        note:"Full recovery from yesterday. Rest is the better default this week unless you're clearly bouncing back well.",
+        warmup:"If running: 5min walk",
+        main:"Optional 20min very easy, RPE 2-3, or full rest",
+        cooldown:"Stretch and foam roll"}
+    ]
+  },
+  {
+    label:"Week 4", tag:"Taper & Race", dates:"Mon 17 &ndash; Sat 22 Aug",
+    days:[
+      {date:"Mon 17 Aug", name:"Easy Shakeout", type:"run", sub:"RPE 3, short",
+        note:"Volume drops from here. Keep the legs moving, nothing more.",
+        warmup:"5min walk",
+        main:"20min easy, RPE 3",
+        cooldown:"Stretch"},
+      {date:"Tue 18 Aug", name:"Rest", type:"rest", sub:"Optional Light Strength",
+        note:"Full rest, or a very light maintenance strength session if you feel restless.",
+        warmup:"—",
+        main:"Full rest, or light mobility + 1 easy stability set",
+        cooldown:"—"},
+      {date:"Wed 19 Aug", name:"Easy Shakeout + Strides", type:"run", sub:"RPE 3, very short",
+        note:"Quick legs-on session, keeps everything switched on without any fatigue cost.",
+        warmup:"5min walk",
+        main:"15min easy, RPE 3, then 3 x 20s strides",
+        cooldown:"Stretch"},
+      {date:"Thu 20 Aug", name:"Rest", type:"rest", sub:"Full Rest",
+        note:"Full rest, two days out. Sleep and hydration matter more than anything on the training plan this week.",
+        warmup:"—", main:"Full rest", cooldown:"—"},
+      {date:"Fri 21 Aug", name:"Easy Shakeout", type:"run", sub:"RPE 3, very short",
+        note:"Short and easy, plus your final race-morning nutrition check-in tonight, everything ready and laid out.",
+        warmup:"5min walk",
+        main:"10-15min very easy, RPE 3",
+        cooldown:"Stretch, lay out race kit and fuelling for tomorrow"},
+      {date:"Sat 22 Aug", name:"RACE DAY: PUfHie", type:"race", sub:"25km",
+        note:"This is it. Trust the work. Start controlled, settle into your effort, and remember why you're doing this.",
+        warmup:"Standard pre-race warm-up, 10min easy jog + dynamic mobility",
+        main:"25km, Beau Constantia to Green Point Cricket Club via Platteklip Gorge. Race by feel, execute your fuelling plan exactly as rehearsed",
+        cooldown:"Walk it out, refuel, and celebrate. First race of the block, done. We'll build the next block based on how this one felt."}
+    ]
+  }
+];
+
+var typeSubMap = {run:"Run", long:"Long Run", rest:"Rest", strength:"Strength", race:"Race Day"};
+
+function renderWeeks(){
+  var container = document.getElementById('weeks-container');
+  var html = '';
+  WEEKS.forEach(function(week, wi){
+    var bodyId = 'week-body-'+wi;
+    html += '<div class="week-block">';
+    html += '<div class="week-header" data-target="'+bodyId+'">';
+    html += '  <div class="wh-left"><div class="week-tag">'+week.tag+'</div><h2>'+week.label+'</h2><span class="week-dates">'+week.dates+'</span></div>';
+    html += '  <div class="week-expand-btn" id="icon-'+bodyId+'">'+(wi===0 ? '−' : '+')+'</div>';
+    html += '</div>';
+    html += '<div class="week-body'+(wi===0 ? ' open' : '')+'" id="'+bodyId+'">';
+    week.days.forEach(function(day, di){
+      var id = 'day-'+wi+'-'+di;
+      html += '<div class="day-card type-'+day.type+'">';
+      html += '  <div class="day-card-head" data-target="'+id+'">';
+      html += '    <div class="dh-left"><span class="day-name">'+day.date+' &middot; '+day.name+'</span><span class="day-sub">'+day.sub+'</span></div>';
+      html += '    <div class="expand-btn" id="icon-'+id+'">+</div>';
+      html += '  </div>';
+      html += '  <div class="day-card-body" id="'+id+'">';
+      html += '    <div class="coach-note">'+day.note+'</div>';
+      html += '    <div class="session-cols">';
+      html += '      <div class="session-col"><div class="col-label">Warm-up</div><p>'+day.warmup+'</p></div>';
+      html += '      <div class="session-col"><div class="col-label">Main Session</div><p>'+day.main+'</p></div>';
+      html += '      <div class="session-col"><div class="col-label">Cool-down</div><p>'+day.cooldown+'</p></div>';
+      html += '    </div>';
+      html += '  </div>';
+      html += '</div>';
+    });
+    html += '</div>'; // close week-body
+    html += '</div>'; // close week-block
+  });
+  container.innerHTML = html;
+}
+
+document.addEventListener('DOMContentLoaded', function(){
+  renderWeeks();
+
+  // Tab navigation
+  var tabBtns = document.querySelectorAll('.tab-btn');
+  var panels = {
+    schedule: document.getElementById('panel-schedule'),
+    overview: document.getElementById('panel-overview'),
+    strength: document.getElementById('panel-strength'),
+    pace: document.getElementById('panel-pace')
+  };
+  tabBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      Object.keys(panels).forEach(function(k){ panels[k].classList.remove('active'); });
+      panels[btn.getAttribute('data-tab')].classList.add('active');
+      window.scrollTo({top:0, behavior:'instant'});
+    });
+  });
+
+  // Day card + week header expand/collapse (event delegation, iOS-safe)
+  document.getElementById('weeks-container').addEventListener('click', function(e){
+    var head = e.target.closest('.day-card-head') || e.target.closest('.week-header');
+    if(!head) return;
+    var targetId = head.getAttribute('data-target');
+    var body = document.getElementById(targetId);
+    var icon = document.getElementById('icon-'+targetId);
+    var isOpen = body.classList.contains('open');
+    body.classList.toggle('open', !isOpen);
+    icon.textContent = isOpen ? '+' : '−';
+  });
+  document.getElementById('weeks-container').addEventListener('touchend', function(e){
+    var head = e.target.closest('.day-card-head') || e.target.closest('.week-header');
+    if(!head) return;
+    e.preventDefault();
+    head.click();
+  });
+
+  // Modals
+  function openModal(id){ document.getElementById(id).classList.add('open'); }
+  function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+  document.getElementById('btn-home').addEventListener('click', function(){ openModal('modal-home'); });
+  document.getElementById('btn-cal').addEventListener('click', function(){ openModal('modal-cal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-overlay').forEach(function(ov){
+    ov.addEventListener('click', function(e){ if(e.target === ov) ov.classList.remove('open'); });
+  });
+
+  // Device toggles inside modals
+  document.querySelectorAll('.device-toggle').forEach(function(group){
+    var btns = group.querySelectorAll('.dt-btn');
+    btns.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        btns.forEach(function(b){ b.classList.remove('active'); });
+        btn.classList.add('active');
+        var sheet = group.parentElement;
+        sheet.querySelectorAll('.modal-steps').forEach(function(s){ s.classList.remove('active'); });
+        document.getElementById(btn.getAttribute('data-target')).classList.add('active');
+      });
+    });
+  });
+
+  // ICS calendar export
+  document.getElementById('btn-download-ics').addEventListener('click', function(){
+    var events = [];
+    var dateMap = {
+      "Mon 27 Jul":"20260727","Tue 28 Jul":"20260728","Wed 29 Jul":"20260729","Thu 30 Jul":"20260730","Fri 31 Jul":"20260731","Sat 1 Aug":"20260801","Sun 2 Aug":"20260802",
+      "Mon 3 Aug":"20260803","Tue 4 Aug":"20260804","Wed 5 Aug":"20260805","Thu 6 Aug":"20260806","Fri 7 Aug":"20260807","Sat 8 Aug":"20260808","Sun 9 Aug":"20260809",
+      "Mon 10 Aug":"20260810","Tue 11 Aug":"20260811","Wed 12 Aug":"20260812","Thu 13 Aug":"20260813","Fri 14 Aug":"20260814","Sat 15 Aug":"20260815","Sun 16 Aug":"20260816",
+      "Mon 17 Aug":"20260817","Tue 18 Aug":"20260818","Wed 19 Aug":"20260819","Thu 20 Aug":"20260820","Fri 21 Aug":"20260821","Sat 22 Aug":"20260822"
+    };
+    WEEKS.forEach(function(week){
+      week.days.forEach(function(day){
+        var d = dateMap[day.date];
+        if(!d) return;
+        events.push({d:d, name:day.name, desc:(day.note+'\\n\\nWarm-up: '+day.warmup+'\\nMain: '+day.main+'\\nCool-down: '+day.cooldown)});
+      });
+    });
+    var ics = 'BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//findYOURgroove//PUfHie Block//EN\r\n';
+    events.forEach(function(ev, i){
+      var esc = ev.desc.replace(/,/g,'\\,').replace(/\n/g,'\\n');
+      ics += 'BEGIN:VEVENT\r\n';
+      ics += 'UID:zoe-pufhie-'+i+'@findyourgroove\r\n';
+      ics += 'DTSTAMP:'+ev.d+'T060000Z\r\n';
+      ics += 'DTSTART;VALUE=DATE:'+ev.d+'\r\n';
+      ics += 'SUMMARY:'+ev.name+' (Zoë)\r\n';
+      ics += 'DESCRIPTION:'+esc+'\r\n';
+      ics += 'END:VEVENT\r\n';
+    });
+    ics += 'END:VCALENDAR\r\n';
+    var blob = new Blob([ics], {type:'text/calendar'});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'zoe_pufhie_block.ics';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  });
+});
+</script>
+</body>
+</html>
